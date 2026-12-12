@@ -107,8 +107,6 @@ Mirror/
 └── README.md
 ```
 
-*Note: Update the folder structure to match the actual repository.*
-
 ## Getting Started
 
 ### Prerequisites
